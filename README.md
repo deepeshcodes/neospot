@@ -8,6 +8,9 @@ A research prototype that screens a close-up of newborn skin for signs that a bi
 
 Built by team OneCure for HackTheCure (Disease Detection & Prevention; Maternal, Child & Reproductive Health).
 
+<img width="870" height="1017" alt="image" src="https://github.com/user-attachments/assets/2e38c526-5b96-48eb-aa37-fd47a9156463" />
+
+
 ## The problem
 Newborn jaundice is usually harmless, but severe cases can cause brain damage or death. A modelling study estimated 114,100 avoidable neonatal deaths in 2010 from Rh disease and extreme jaundice combined [1]. The burden is significant in low- and middle-income countries [2]. Jaundice can be hard to see, especially on darker skin [3].
 
