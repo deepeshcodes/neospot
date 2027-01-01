@@ -44,9 +44,6 @@ Held-out test set: 336 photos from 112 infants, scored per photo.
 
 It **missed 15** high-bilirubin photos and **falsely flagged 78** others.
 
-![Confusion matrix](images/confusion_matrix.png)
-![Heatmap examples](images/heatmaps.png)
-
 ### Background check
 We trained a second model the same way, with the skin window hidden. It scored **0.675 AUC** on the test set, where 0.5 is guessing. The card and surroundings therefore carry some information about the label, possibly from lighting or how photos were taken. The skin model may rely partly on similar clues. We have not ruled this out.
 
