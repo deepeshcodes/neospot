@@ -1,6 +1,6 @@
 <img width="870" height="1017" alt="image" src="https://github.com/user-attachments/assets/2e38c526-5b96-48eb-aa37-fd47a9156463" />
 
-Video Demo: https://youtu.be/YxLVIlCa6gQ?si=Clw8yoQ9BqfCOhm9
+[![Project Demo on YouTube](https://youtube.com)](https://youtu.be/YxLVIlCa6gQ)
 
 # NeoSpot
 
