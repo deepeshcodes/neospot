@@ -1,5 +1,7 @@
 <img width="870" height="1017" alt="image" src="https://github.com/user-attachments/assets/2e38c526-5b96-48eb-aa37-fd47a9156463" />
 
+https://youtu.be/YxLVIlCa6gQ?si=Clw8yoQ9BqfCOhm9
+
 # NeoSpot
 
 A research prototype that screens a close-up of newborn skin for signs that a bilirubin test is needed. It runs in the browser.
