@@ -5,6 +5,7 @@
 A research prototype that screens a close-up of newborn skin for signs that a bilirubin test is needed. It runs in the browser.
 
 **Live demo:** https://deepeshcodes.github.io/neospot/
+**Devpost** https://devpost.com/software/neospot
 
 > **Not a medical device and not a diagnosis.** It misses some cases. If you are worried about a baby, see a clinician, whatever the app says.
 
